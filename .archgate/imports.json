@@ -2,8 +2,8 @@
   "imports": [
     {
       "source": "BarretoTech/enterprise-adrs/packs/ci-runners",
-      "version": "1.4.2",
-      "importedAt": "2026-11-22T00:31:51.034Z",
+      "version": "1.5.2",
+      "importedAt": "2026-12-01T16:31:00.164Z",
       "adrIds": [
         "ARCH-001"
       ]
